@@ -216,6 +216,53 @@ html {
     margin-bottom: 0.5rem;
 }
 
+/* AJL Result Table */
+.result-table-wrap {
+    overflow-x: auto;
+    margin-top: 0.5rem;
+}
+
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+}
+
+.result-table th,
+.result-table td {
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 0.75rem;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.result-table thead th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.result-table tbody th {
+    background-color: #f2f0fb;
+    font-weight: 600;
+    text-align: left;
+    border-top: 2px solid #ded9f5;
+}
+
+.result-table tbody tr:first-child th {
+    border-top: 1px solid var(--border-color);
+}
+
+.result-table td.result-rank {
+    color: #555;
+}
+
+.result-table .result-highlight {
+    color: var(--primary-hover);
+    font-weight: 700;
+}
+
 /* Timeline */
 .timeline {
     display: flex;
@@ -822,4 +869,66 @@ html {
 /* スクロール時の余白調整 */
 html {
     scroll-padding-top: 120px;   /* メインnavbar + サブnavbar の高さ分 */
+}
+
+/* 418ページ */
+.teapot-hero {
+    border-bottom: none;
+    margin-bottom: 1rem;
+}
+
+.teapot-emoji {
+    display: block;
+    font-size: clamp(4rem, 14vw, 7rem);
+    line-height: 1;
+    margin-bottom: 1rem;
+    animation: teapot-bob 3s ease-in-out infinite;
+}
+
+@keyframes teapot-bob {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+.status-code {
+    font-size: clamp(5rem, 20vw, 10rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    color: var(--primary-color);
+    text-shadow: 0 6px 0 rgba(138, 123, 216, 0.15);
+    margin-bottom: 0.5rem;
+}
+
+.http-example {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    background-color: #1f2430;
+    color: #e6e6e6;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.http-example .http-method {
+    color: #8fd3ff;
+    font-weight: 700;
+}
+
+.http-example .http-status-line {
+    color: #9fe0a8;
+    font-weight: 700;
+}
+
+.teapot-actions {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .teapot-emoji {
+        animation: none;
+    }
 }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>418 I'm a teapot - Rino-program</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title"><a href="index.html" style="color: inherit; text-decoration: none;">Rino-program</a></h1>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="notice.html" class="nav-link">注意事項</a></li>
+                <li><a href="notices/index.html" class="nav-link">お知らせ一覧</a></li>
+                <li><a href="index.html" class="nav-link">トップ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <header class="header-section teapot-hero">
+            <span class="teapot-emoji" aria-hidden="true">🫖</span>
+            <p class="status-code" aria-label="HTTPステータスコード 418">418</p>
+            <h1>I'm a teapot</h1>
+            <p class="subtitle">私はティーポットです。</p>
+        </header>
+
+        <section class="content-section">
+            <h2>このページについて</h2>
+            <p>このページは <strong>HTTP 418 I'm a teapot</strong> をモチーフにしたイースターエッグです。</p>
+            <p>418は、1998年のエイプリルフールに公開されたRFC「HTCPCP（Hyper Text Coffee Pot Control Protocol）」で定義された、ちょっと冗談めいたステータスコードです。ティーポットにコーヒーを淹れさせようとすると返されます。</p>
+
+            <pre class="http-example"><code><span class="http-method">GET</span> /418 HTTP/1.1
+Host: example.com
+
+<span class="http-status-line">HTTP/1.1 418 I'm a teapot</span>
+Content-Type: text/html; charset=UTF-8</code></pre>
+
+            <p class="note">※ GitHub Pagesでは任意のHTTPステータスコードを返せないため、このページは418をテーマにした通常のHTMLページです。</p>
+
+            <div class="teapot-actions">
+                <a href="index.html" class="notice-button">トップページへ戻る</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Rino-program. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
