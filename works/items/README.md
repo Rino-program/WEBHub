@@ -12,7 +12,7 @@
 | `achievements-002/` | AtCoder 最高レート 1031 | 実績 |
 | `achievements-003/` | AJL2026 Summer 高2ヒューリスティック部門 6位入賞 | 実績 |
 | `certifications-003/` | ロボット検定2級 | 資格 |
-| `python-exams.vol1/` | Pythonの資格を2種類取得した話（資格カード） | 資格 |
+| `python-exams.vol1/` | Pythonの資格を中3・高1で2種類取得した話（資格カード） | 資格 |
 
 `python-exams.vol1/` は、Python3エンジニア認定基礎試験とPythonプログラミング能力認定試験2級をまとめた記事ページです。ハブの資格カードからリンクしています。
 
