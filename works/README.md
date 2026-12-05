@@ -47,7 +47,7 @@ works/
    ├─ achievements-002/   … AtCoder 最高レート 1031
    ├─ achievements-003/   … AJL2026 Summer 6位入賞
    ├─ certifications-003/ … ロボット検定2級
-   └─ python-exams.vol1/  … Pythonの資格について（資格カード）
+   └─ python-exams.vol1/  … Pythonの資格を2種類取得した話（資格カード）
 ```
 
 - 各フォルダの `index.html` が、その項目の詳細ページです。
