@@ -1,0 +1,101 @@
+/* このページはサブナビがないため、固定ナビ分だけジャンプ位置を調整 */
+html {
+    scroll-padding-top: 40px;
+}
+
+.article-body p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.article-body h4 {
+    margin: 1.75rem 0 0.65rem;
+    padding: 0.35rem 0.7rem;
+    background-color: #f1eefb;
+    border-left: 3px solid var(--primary-color);
+    border-radius: 4px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.article-body .content-section:not(.toc-section) {
+    margin-bottom: 1.25rem;
+    padding: 1.5rem;
+}
+
+#difference .result-table th,
+#difference .result-table td {
+    white-space: normal;
+    text-align: left;
+}
+
+#difference .result-table thead th {
+    text-align: center;
+}
+
+#certificates .exam-gallery {
+    margin-top: 0.75rem;
+}
+
+.exam-gallery a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 320px;
+    padding: 0.5rem;
+    background-color: #f7f7f7;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+}
+
+.exam-gallery img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    border: none;
+    border-radius: 4px;
+}
+
+.back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background-color: var(--primary-hover);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .exam-gallery a {
+        height: 280px;
+    }
+
+    .back-to-top {
+        right: 0.9rem;
+        bottom: 0.9rem;
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ページタイトル - Rino-program</title>
+    <link rel="stylesheet" href="../../../styles.css">
+    <link rel="stylesheet" href="../items-style.css">
+</head>
+<body>
+    <!--
+        新しい項目ページの雛形です。
+        この _template フォルダをコピーして、フォルダ名を項目IDに変更してください。
+        例: works/items/my-project/index.html
+    -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title"><a href="../../../index.html" style="color: inherit; text-decoration: none;">Rino-program</a></h1>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../../index.html" class="nav-link">作品・実績</a></li>
+                <li><a href="../../../notice.html" class="nav-link">注意事項</a></li>
+                <li><a href="../../../notices/index.html" class="nav-link">お知らせ一覧</a></li>
+                <li><a href="../../../index.html" class="nav-link">トップ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-hero item-hero">
+            <div class="item-meta">
+                <span class="item-badge" data-category="works">カテゴリ</span>
+                <time class="item-date" datetime="2026-01-01">2026.01.01</time>
+            </div>
+            <h1>ページタイトル</h1>
+            <p class="section-lead">ここに概要を書きます。</p>
+            <ul class="item-tags">
+                <li>タグ1</li>
+                <li>タグ2</li>
+            </ul>
+        </header>
+
+        <section class="content-section">
+            <h2>詳細</h2>
+            <div class="item-placeholder">
+                <p><strong>本文は準備中です。</strong></p>
+                <p>このページを編集して、内容を追加してください。画像などの素材も同じフォルダに置けます。</p>
+            </div>
+            <p class="item-back"><a href="../../index.html">作品・実績一覧に戻る</a></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Rino-program. All rights reserved.</p>
+    </footer>
+
+    <script src="../../../script.js"></script>
+</body>
+</html>

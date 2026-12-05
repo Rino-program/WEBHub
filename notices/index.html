@@ -14,6 +14,7 @@
             <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
             <ul class="nav-menu" id="navMenu">
                 <li><a href="../community.html" class="nav-link">界隈紹介</a></li>
+                <li><a href="../works/index.html" class="nav-link">作品・実績</a></li>
                 <li><a href="../notice.html" class="nav-link">注意事項</a></li>
                 <li><a href="../index.html#notice" class="nav-link">トップ</a></li>
             </ul>
@@ -39,7 +40,9 @@
             const res = await fetch('data.json');
             if (!res.ok) return;
             const data = await res.json();
-            const notices = Array.isArray(data.notices) ? data.notices : [];
+            const notices = (Array.isArray(data.notices) ? data.notices : [])
+                .slice()
+                .sort((a, b) => Number(b.id) - Number(a.id));
             const container = document.getElementById('noticesList');
             container.innerHTML = '';
             notices.forEach(n => {

@@ -51,6 +51,9 @@ function updateActiveLink() {
 
 // Load latest 3 notices for main page from notices/data.json
 async function loadMainNotices() {
+    const container = document.getElementById('mainNoticeList');
+    if (!container) return;
+
     try {
         const res = await fetch('notices/data.json');
         if (!res.ok) return;
@@ -60,8 +63,6 @@ async function loadMainNotices() {
             .slice()
             .sort((a, b) => Number(b.id) - Number(a.id))
             .slice(0, 3);
-        const container = document.getElementById('mainNoticeList');
-        if (!container) return;
         container.innerHTML = '';
         latestNotices.forEach(n => {
             // create a clickable card that navigates to detail page when tapped

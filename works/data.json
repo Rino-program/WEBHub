@@ -1,0 +1,38 @@
+{
+  "categories": [
+    {
+      "id": "works",
+      "label": "作ったもの",
+      "description": "制作したサイト・ページ・ツールなど。"
+    },
+    {
+      "id": "activities",
+      "label": "やったこと",
+      "description": "参加した大会や活動の記録。"
+    },
+    {
+      "id": "achievements",
+      "label": "実績",
+      "description": "達成したこと・受賞歴など。"
+    },
+    {
+      "id": "certifications",
+      "label": "資格",
+      "description": "取得した資格・検定。"
+    }
+  ],
+  "items": [
+    {
+      "id": "python-exams",
+      "category": "certifications",
+      "date": "2026-12-05",
+      "created": "2025-06-20",
+      "updated": "2026-12-05",
+      "title": "Pythonの資格を2種類取得した話",
+      "summary": "Python3エンジニア認定基礎試験とPythonプログラミング能力認定試験2級に合格するためにしたことや感想についてまとめました。",
+      "tags": ["Python", "資格", "試験"],
+      "href": "items/python-exams.vol1/",
+      "linkLabel": "記事を読む"
+    }
+  ]
+}
