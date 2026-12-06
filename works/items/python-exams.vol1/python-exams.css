@@ -3,6 +3,17 @@ html {
     scroll-padding-top: 40px;
 }
 
+.container {
+    max-width: 1080px;
+}
+
+.article-body {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 2rem;
+}
+
 .article-body p {
     margin-bottom: 1rem;
     line-height: 1.8;
@@ -19,8 +30,16 @@ html {
 }
 
 .article-body .content-section:not(.toc-section) {
-    margin-bottom: 1.25rem;
-    padding: 1.5rem;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.article-body .content-section + .content-section {
+    margin-top: 2.5rem;
+    padding-top: 0;
 }
 
 #difference .result-table th,
@@ -124,6 +143,17 @@ html {
     height: 18px;
     flex-shrink: 0;
     fill: currentColor;
+}
+
+@media (max-width: 768px) {
+    .article-body {
+        padding: 1.25rem;
+    }
+
+    .article-body .content-section + .content-section {
+        margin-top: 2rem;
+        padding-top: 0;
+    }
 }
 
 @media (max-width: 600px) {
