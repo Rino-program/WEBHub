@@ -927,6 +927,39 @@ html {
     margin-top: 2rem;
 }
 
+/* AtCoder Rating Colors */
+.atcoder-rating--gray {
+    color: #808080;
+}
+
+.atcoder-rating--brown {
+    color: #804000;
+}
+
+.atcoder-rating--green {
+    color: #008000;
+}
+
+.atcoder-rating--cyan {
+    color: #00C0C0;
+}
+
+.atcoder-rating--blue {
+    color: #0000FF;
+}
+
+.atcoder-rating--yellow {
+    color: #C0C000;
+}
+
+.atcoder-rating--orange {
+    color: #FF8000;
+}
+
+.atcoder-rating--red {
+    color: #FF0000;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .teapot-emoji {
         animation: none;
