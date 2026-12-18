@@ -1,0 +1,8 @@
+# Python caches created by local runs
+__pycache__/
+*.py[cod]
+
+# WEBHub's root .gitignore ignores *.txt globally; keep card files tracked.
+!scripts/requirements.txt
+!assets/fonts/OFL-SpaceGrotesk.txt
+!assets/fonts/OFL-JetBrainsMono.txt

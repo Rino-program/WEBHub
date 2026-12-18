@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rino-program">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242953"/>
+      <stop offset=".55" stop-color="#141830"/>
+      <stop offset="1" stop-color="#241b46"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#8a7bd8" stop-opacity=".82"/>
+      <stop offset=".62" stop-color="#8a7bd8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="1" r=".85">
+      <stop offset="0" stop-color="#3ea36b" stop-opacity=".24"/>
+      <stop offset=".7" stop-color="#3ea36b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ded6fb"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".075" stroke-width="2"/>
+    </pattern>
+    <clipPath id="clip"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+    <rect width="512" height="512" fill="url(#grid)"/>
+    <rect width="512" height="512" fill="url(#glow)"/>
+    <rect width="512" height="512" fill="url(#glow2)"/>
+    <g transform="translate(76.74 384) scale(0.36 -0.36)">
+      <path d="M66 0V700H370Q436 700 485.0 677.0Q534 654 561.0 612.0Q588 570 588 513V501Q588 438 558.0 399.0Q528 360 484 342V324Q524 322 546.0 296.5Q568 271 568 229V0H436V210Q436 234 423.5 249.0Q411 264 382 264H198V0ZM198 384H356Q403 384 429.5 409.5Q456 435 456 477V487Q456 529 430.0 554.5Q404 580 356 580H198Z" fill="url(#ink)"/>
+    </g>
+    <g transform="translate(305 328) scale(0.28 -0.28)">
+      <path d="M-8.300537109375 -200 285.699462890625 700H388.9510498046875L94.9510498046875 -200Z" fill="#b3a6ee"/>
+    </g>
+    <circle cx="414" cy="110" r="21" fill="#6fdc9b"/>
+    <circle cx="414" cy="110" r="29" fill="none" stroke="#6fdc9b" stroke-opacity=".28" stroke-width="5"/>
+  </g>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="110.5" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3"/>
+</svg>

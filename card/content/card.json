@@ -1,0 +1,78 @@
+{
+  "canonicalUrl": "https://rino-program.github.io/WEBHub/card/",
+  "title": "Rino-program | Digital Name Card",
+  "description": "Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。",
+  "person": {
+    "name": "Rino-program",
+    "kana": "りの / Rinopro",
+    "tagline": "競プロ・Android/Webアプリ開発など",
+    "avatar": "assets/img/avatar.webp",
+    "avatarAlt": "Rino-programのアイコン（AtCoderプロフィール画像）"
+  },
+  "atcoder": {
+    "userId": "yakiringo",
+    "profileUrl": "https://atcoder.jp/users/yakiringo",
+    "historyUrl": "https://atcoder.jp/users/yakiringo/history/json"
+  },
+  "topics": {
+    "algorithms": {
+      "value": "グラフ問題"
+    },
+    "languages": {
+      "value": "Python使い & 資格持ち",
+      "chips": ["Python", "C++", "JavaScript"],
+      "notes": [
+        "Python3エンジニア認定基礎試験",
+        "Pythonプログラミング能力認定試験2級 合格"
+      ]
+    },
+    "favoriteProblems": [
+      {
+        "id": "ABC459 E",
+        "title": "Select from Subtrees",
+        "url": "https://atcoder.jp/contests/abc459/tasks/abc459_e"
+      },
+      {
+        "id": "ABC431 C",
+        "title": "Robot Factory",
+        "url": "https://atcoder.jp/contests/abc431/tasks/abc431_c"
+      },
+      {
+        "id": "ABC322 D",
+        "title": "Polyomino",
+        "url": "https://atcoder.jp/contests/abc322/tasks/abc322_d"
+      }
+    ],
+    "message": "パソコン関係の事が大好きな高校二年生です！"
+  },
+  "links": [
+    {
+      "id": "x",
+      "label": "X",
+      "handle": "@Rinoprogram",
+      "url": "https://x.com/Rinoprogram",
+      "icon": "x"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@Rino-program",
+      "url": "https://github.com/Rino-program",
+      "icon": "github"
+    },
+    {
+      "id": "atcoder",
+      "label": "AtCoder",
+      "handle": "@yakiringo",
+      "url": "https://atcoder.jp/users/yakiringo",
+      "icon": "atcoder"
+    },
+    {
+      "id": "website",
+      "label": "公式サイト",
+      "handle": "WEBHub",
+      "url": "https://rino-program.github.io/WEBHub",
+      "icon": "globe"
+    }
+  ]
+}

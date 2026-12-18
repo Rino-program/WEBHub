@@ -1,0 +1,3 @@
+# Only needed when regenerating assets/qr/page-url.svg (URL changes).
+# The weekly AtCoder updater and build script use the Python standard library.
+segno>=1.6,<2

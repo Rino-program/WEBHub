@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VIP+5+5ryqS/fFydUp2B67gd9ll3GwSX/Qyd+SwreZo='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rino-program | Digital Name Card</title>
+  <meta name="description" content="Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#151931">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://rino-program.github.io/WEBHub/card/">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="Rino-program Digital Name Card">
+  <meta property="og:title" content="Rino-program | Digital Name Card">
+  <meta property="og:description" content="Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。">
+  <meta property="og:url" content="https://rino-program.github.io/WEBHub/card/">
+  <meta property="og:image" content="https://rino-program.github.io/WEBHub/card/assets/og/ogp.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rino-programのデジタル名刺。競プロ・Android/Webアプリ開発など">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Rinoprogram">
+  <meta name="twitter:title" content="Rino-program | Digital Name Card">
+  <meta name="twitter:description" content="Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。">
+  <meta name="twitter:image" content="https://rino-program.github.io/WEBHub/card/assets/og/ogp.png">
+  <meta name="twitter:image:alt" content="Rino-programのデジタル名刺。競プロ・Android/Webアプリ開発など">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rino-program","alternateName":["りの","Rinopro","yakiringo"],"url":"https://rino-program.github.io/WEBHub/card/","image":"https://rino-program.github.io/WEBHub/card/assets/img/avatar.webp","description":"Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。","sameAs":["https://x.com/Rinoprogram","https://github.com/Rino-program","https://atcoder.jp/users/yakiringo","https://rino-program.github.io/WEBHub"],"knowsAbout":["競技プログラミング","グラフ問題","Python","Androidアプリ開発","Webアプリ開発"]}</script>
+  <script src="data/atcoder.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <rect x="9" y="9" width="11" height="11" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M5 15H4.2A2.2 2.2 0 0 1 2 12.8V4.2A2.2 2.2 0 0 1 4.2 2h8.6A2.2 2.2 0 0 1 15 4.2V5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-share" viewBox="0 0 24 24">
+      <path d="M12 15V3m0 0L8 7m4-4 4 4M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-qr" viewBox="0 0 24 24">
+      <path d="M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9M20 15v3.5a1.5 1.5 0 0 1-1.5 1.5H15M9 20H5.5A1.5 1.5 0 0 1 4 18.5V15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <rect x="8" y="8" width="3.2" height="3.2" rx=".6" fill="currentColor" stroke="none"/>
+      <rect x="12.8" y="12.8" width="3.2" height="3.2" rx=".6" fill="currentColor" stroke="none"/>
+      <rect x="8" y="14.6" width="1.5" height="1.5" rx=".3" fill="currentColor" stroke="none"/>
+      <rect x="14.6" y="8" width="1.5" height="1.5" rx=".3" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M3 12h18M12 3c2.6 2.5 4 5.5 4 9s-1.4 6.5-4 9c-2.6-2.5-4-5.5-4-9s1.4-6.5 4-9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-offline" viewBox="0 0 24 24">
+      <path d="M12 3 5 6v5c0 4.2 2.8 7.5 7 9 4.2-1.5 7-4.8 7-9V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="m9 11.8 2.1 2.1 4-4.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932 5.064-6.933ZM17.61 20.645h2.039L6.486 3.24H4.298L17.61 20.645Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-atcoder" viewBox="0 0 24 24">
+      <path d="M4.3 16.6 2.2 12.8a1.7 1.7 0 0 1 0-1.6l2.1-3.8M19.7 7.4l2.1 3.8a1.7 1.7 0 0 1 0 1.6l-2.1 3.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M7.2 18.8 10.9 5.2h2.2l3.7 13.6h-2.4l-.7-3H10.3l-.7 3H7.2Zm3.7-5.1h2.6l-1.3-5.5-1.3 5.5Z" fill="currentColor" stroke="none"/>
+    </symbol>
+  </svg>
+
+  <div class="page" id="top">
+    <main id="main" class="layout">
+      <section class="cover" aria-labelledby="cover-title">
+        <article class="name-card" aria-labelledby="cover-title">
+          <svg class="name-card__pulse" viewBox="0 0 360 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="hero-pulse-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a7bd8" stop-opacity="0"/><stop offset=".45" stop-color="#a99cf0" stop-opacity=".55"/><stop offset="1" stop-color="#6fdc9b" stop-opacity=".9"/></linearGradient><linearGradient id="hero-pulse-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a7bd8" stop-opacity=".22"/><stop offset="1" stop-color="#8a7bd8" stop-opacity="0"/></linearGradient></defs><path d="M0.0 173.7 L15.7 172.3 L31.3 163.0 L47.0 173.7 L62.6 186.0 L78.3 175.2 L93.9 163.4 L109.6 149.7 L125.2 162.5 L140.9 147.8 L156.5 147.3 L172.2 136.0 L187.8 122.3 L203.5 114.4 L219.1 118.3 L234.8 111.0 L250.4 105.1 L266.1 110.5 L281.7 110.5 L297.4 89.4 L313.0 54.1 L328.7 44.8 L344.3 41.8 L360.0 34.0 L360.0 200.0 L0 200.0 Z" fill="url(#hero-pulse-fill)"/><path d="M0.0 173.7 L15.7 172.3 L31.3 163.0 L47.0 173.7 L62.6 186.0 L78.3 175.2 L93.9 163.4 L109.6 149.7 L125.2 162.5 L140.9 147.8 L156.5 147.3 L172.2 136.0 L187.8 122.3 L203.5 114.4 L219.1 118.3 L234.8 111.0 L250.4 105.1 L266.1 110.5 L281.7 110.5 L297.4 89.4 L313.0 54.1 L328.7 44.8 L344.3 41.8 L360.0 34.0" fill="none" stroke="url(#hero-pulse-line)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+          <div class="name-card__glow" aria-hidden="true"></div>
+          <div class="name-card__top">
+            <div class="name-card__avatar">
+              <img src="assets/img/avatar.webp" width="360" height="360" alt="Rino-programのアイコン（AtCoderプロフィール画像）" fetchpriority="high">
+            </div>
+            <div class="name-card__meta">
+              <p class="eyebrow eyebrow--light"><span class="eyebrow__spark" aria-hidden="true"></span>Digital Name Card</p>
+              <p class="name-card__kana">りの / Rinopro</p>
+            </div>
+          </div>
+          <h1 id="cover-title" class="name-card__name">Rino-program</h1>
+          <p class="name-card__tagline">競プロ・Android/Webアプリ開発など</p>
+          <div class="name-card__bottom">
+            <a class="name-card__atcoder" href="https://atcoder.jp/users/yakiringo" target="_blank" rel="noopener noreferrer">
+              <span class="name-card__atcoder-label">AtCoder
+                <svg class="icon name-card__atcoder-arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+              </span>
+              <span class="name-card__atcoder-id">@yakiringo</span>
+              <span class="sr-only">（新しいタブで開く）</span>
+            </a>
+            <span class="rating-pill tier-green"><span class="rating-pill__label">Rate</span><span class="rating-pill__value">1152</span></span>
+          </div>
+        </article>
+
+        <aside class="cover__aside" aria-label="クイックアクション">
+          <p class="eyebrow">Quick Actions</p>
+          <p class="cover__aside-title">この名刺を、<br>その場で共有。</p>
+          <div class="cover__aside-actions">
+            <button class="btn btn--primary" type="button" data-qr-open aria-haspopup="dialog" aria-controls="qr-dialog">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-qr"></use></svg>
+              <span>QRを表示</span>
+            </button>
+            <button class="btn btn--secondary" type="button" data-share>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-share"></use></svg>
+              <span>共有</span>
+            </button>
+          </div>
+          <div class="cover__aside-cue" aria-hidden="true">
+            <span class="cover__cue-line"></span>
+            <span class="cover__cue-label">Scroll to explore</span>
+          </div>
+        </aside>
+
+        <div class="cover__cue" aria-hidden="true">
+          <span class="cover__cue-line"></span>
+          <span class="cover__cue-label">Scroll to explore</span>
+        </div>
+
+        <div class="cover__actions" role="group" aria-label="この名刺のアクション">
+          <button class="btn btn--primary" type="button" data-qr-open aria-haspopup="dialog" aria-controls="qr-dialog">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-qr"></use></svg>
+            <span>QRを表示</span>
+          </button>
+          <button class="btn btn--secondary" type="button" data-share>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-share"></use></svg>
+            <span>共有</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="content">
+        <section id="atcoder" class="section" aria-labelledby="atcoder-title">
+          <header class="section__head">
+            <div class="section__title-group">
+              <p class="eyebrow">AtCoder / Rating</p>
+              <h2 id="atcoder-title">レートと直近の成績</h2>
+            </div>
+            <a class="text-link" href="https://atcoder.jp/users/yakiringo" target="_blank" rel="noopener noreferrer">
+              <span>@yakiringo</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+              <span class="sr-only">（AtCoderプロフィール、新しいタブで開く）</span>
+            </a>
+          </header>
+
+          <div class="panel atcoder-panel">
+            <div class="rating-grid">
+              <div class="rating-tile rating-tile--current tier-green"><div class="rating-tile__head"><span class="rating-tile__label">現在レート</span><span class="tier-tag"><span class="tier-tag__dot" aria-hidden="true"></span>Green</span></div><div class="rating-badge"><span class="rating-badge__value">1152</span></div><p class="rating-tile__meta">2026.12.12・ABC488</p></div>
+<div class="rating-tile rating-tile--highest tier-green"><div class="rating-tile__head"><span class="rating-tile__label">最高レート</span><span class="tier-tag"><span class="tier-tag__dot" aria-hidden="true"></span>Green</span></div><div class="rating-badge"><span class="rating-badge__value">1152</span></div><p class="rating-tile__meta">2026.12.12・初達成</p></div>
+            </div>
+
+            <div class="latest-perf"><div class="latest-perf__lead"><span class="latest-perf__label">直近のパフォーマンス</span><span class="latest-perf__value">1284</span></div><div class="latest-perf__facts"><span class="fact-chip fact-chip--strong">ABC488</span><span class="fact-chip fact-chip--delta is-up"><span class="sr-only">前回比 </span>+16</span><span class="fact-chip">2,109位</span><span class="fact-chip fact-chip--date"><time datetime="2026-12-12">2026.12.12</time></span></div></div>
+
+            <div class="chart-block">
+              <div class="chart-toolbar">
+                <ul class="chart-legend" aria-label="グラフの凡例">
+                  <li class="legend legend--line"><span class="legend__swatch" aria-hidden="true"></span>レート</li>
+                  <li class="legend legend--bar"><span class="legend__swatch" aria-hidden="true"></span>パフォーマンス</li>
+                </ul>
+                <div class="segmented" role="group" aria-label="グラフの表示範囲">
+                  <button class="segmented__btn is-active" type="button" data-range="recent" aria-pressed="true">直近20回</button>
+                  <button class="segmented__btn" type="button" data-range="all" aria-pressed="false">全期間</button>
+                </div>
+              </div>
+
+              <div class="chart" data-chart data-tier="green" data-chart-ready="false">
+                <div class="chart__fallback">
+                  <p>グラフの表示にはJavaScriptが必要です。</p>
+                  <p>下の「直近の成績を表で見る」から最新の数値を確認できます。</p>
+                </div>
+              </div>
+              <p id="chart-hint" class="sr-only">グラフは左右の矢印キーで各コンテストを確認できます。</p>
+              <div class="chart-caption" data-chart-caption><span class="chart-caption__main"><strong>ABC488</strong><span>2026.12.12</span></span><span class="chart-caption__stats"><span>レート <strong>1152</strong> <span class="delta is-up">+16</span></span><span>Perf <strong>1284</strong></span><span>2,109位</span></span></div>
+              <p class="sr-only" data-chart-status role="status" aria-live="polite"></p>
+            </div>
+
+            <details class="results">
+              <summary class="results__summary">
+                <span class="results__summary-label">直近の成績を表で見る</span>
+                <span class="results__summary-meta">直近10回 <svg class="icon results__chevron" aria-hidden="true" focusable="false"><use href="#icon-chevron-down"></use></svg></span>
+              </summary>
+              <div class="results__scroll" tabindex="0" role="region" aria-label="直近10回の成績表（横にスクロールできます）">
+                <table class="results__table">
+                  <caption class="sr-only">直近10回のratedコンテストの成績</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">日付</th>
+                      <th scope="col">コンテスト</th>
+                      <th scope="col" class="results__num">Perf</th>
+                      <th scope="col">レート（前回比）</th>
+                      <th scope="col" class="results__num">順位</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+<tr><td class="results__date"><time datetime="2026-12-12">2026.12.12</time></td><td class="results__contest">ABC488</td><td class="results__num">1284</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1152</span><span class="delta is-up">+16</span></td><td class="results__num">2,109</td></tr>
+<tr><td class="results__date"><time datetime="2026-12-05">2026.12.05</time></td><td class="results__contest">ABC487</td><td class="results__num">1192</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1136</span><span class="delta is-up">+6</span></td><td class="results__num">2,453</td></tr>
+<tr><td class="results__date"><time datetime="2026-11-28">2026.11.28</time></td><td class="results__contest">ABC486</td><td class="results__num">1283</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1130</span><span class="delta is-up">+19</span></td><td class="results__num">1,900</td></tr>
+<tr><td class="results__date"><time datetime="2026-11-21">2026.11.21</time></td><td class="results__contest">ABC485</td><td class="results__num">1616</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1111</span><span class="delta is-up">+72</span></td><td class="results__num">1,063</td></tr>
+<tr><td class="results__date"><time datetime="2026-11-14">2026.11.14</time></td><td class="results__contest">ABC484</td><td class="results__num">1364</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1039</span><span class="delta is-up">+43</span></td><td class="results__num">1,874</td></tr>
+<tr><td class="results__date"><time datetime="2026-11-07">2026.11.07</time></td><td class="results__contest">ABC483</td><td class="results__num">998</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>996</span><span class="delta is-flat">±0</span></td><td class="results__num">3,448</td></tr>
+<tr><td class="results__date"><time datetime="2026-10-31">2026.10.31</time></td><td class="results__contest">ABC482</td><td class="results__num">892</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>996</span><span class="delta is-down">-11</span></td><td class="results__num">3,026</td></tr>
+<tr><td class="results__date"><time datetime="2026-10-24">2026.10.24</time></td><td class="results__contest">ABC481</td><td class="results__num">1114</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>1007</span><span class="delta is-up">+12</span></td><td class="results__num">2,725</td></tr>
+<tr><td class="results__date"><time datetime="2026-10-17">2026.10.17</time></td><td class="results__contest">ABC480</td><td class="results__num">1116</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>995</span><span class="delta is-up">+15</span></td><td class="results__num">3,146</td></tr>
+<tr><td class="results__date"><time datetime="2026-10-11">2026.10.11</time></td><td class="results__contest">ABC479</td><td class="results__num">910</td><td class="results__rating"><span class="rating-inline tier-green"><span class="rating-inline__dot" aria-hidden="true"></span>980</span><span class="delta is-down">-8</span></td><td class="results__num">3,606</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+
+            <p class="data-note">
+              <span>Rated 80回</span>
+              <span aria-hidden="true">・</span>
+              <span>データ最終更新: 2026.12.18</span>
+              <span aria-hidden="true">・</span>
+              <span>出典: <a href="https://atcoder.jp/users/yakiringo" target="_blank" rel="noopener noreferrer">AtCoder</a>（事前取得）</span>
+            </p>
+          </div>
+        </section>
+
+        <section id="topics" class="section" aria-labelledby="topics-title">
+          <header class="section__head">
+            <div class="section__title-group">
+              <p class="eyebrow">Talking Points</p>
+              <h2 id="topics-title">会話のネタ</h2>
+            </div>
+            <p class="section__sub">話しかけるきっかけにどうぞ</p>
+          </header>
+
+          <div class="topics-grid">
+            <article class="topic-card topic-card--algo">
+              <header class="topic-card__head">
+                <span class="topic-index" aria-hidden="true">01</span>
+                <h3>得意アルゴリズム</h3>
+              </header>
+              <p class="topic-card__hero">グラフ問題</p>
+              <svg class="algo-graphic" viewBox="0 0 170 100" aria-hidden="true" focusable="false">
+                <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+                  <path d="M14 78 46 44 76 62 108 26 148 42"/>
+                  <path d="M46 44 70 18M76 62 112 78M108 26 138 12"/>
+                </g>
+                <g fill="currentColor">
+                  <circle cx="14" cy="78" r="4"/>
+                  <circle cx="46" cy="44" r="5"/>
+                  <circle cx="76" cy="62" r="4"/>
+                  <circle cx="108" cy="26" r="5"/>
+                  <circle cx="148" cy="42" r="4"/>
+                  <circle cx="70" cy="18" r="3"/>
+                  <circle cx="112" cy="78" r="3"/>
+                  <circle cx="138" cy="12" r="3"/>
+                </g>
+              </svg>
+            </article>
+
+            <article class="topic-card topic-card--lang">
+              <header class="topic-card__head">
+                <span class="topic-index" aria-hidden="true">02</span>
+                <h3>使用言語</h3>
+              </header>
+              <p class="topic-card__hero topic-card__hero--md">Python使い &amp; 資格持ち</p>
+              <ul class="lang-chips" aria-label="使用言語"><li class="lang-chip">Python</li><li class="lang-chip">C++</li><li class="lang-chip">JavaScript</li></ul>
+              <p class="topic-card__note"><span>Python3エンジニア認定基礎試験</span><span>Pythonプログラミング能力認定試験2級 合格</span></p>
+            </article>
+
+            <article class="topic-card topic-card--problems">
+              <header class="topic-card__head">
+                <span class="topic-index" aria-hidden="true">03</span>
+                <h3>お気に入り問題</h3>
+              </header>
+              <ul class="problem-list">
+<li><a class="problem-link" href="https://atcoder.jp/contests/abc459/tasks/abc459_e" target="_blank" rel="noopener noreferrer"><span class="problem-link__id">ABC459 E</span><span class="problem-link__title">Select from Subtrees</span><span class="sr-only">（AtCoder、新しいタブで開く）</span><svg class="icon problem-link__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></a></li>
+<li><a class="problem-link" href="https://atcoder.jp/contests/abc431/tasks/abc431_c" target="_blank" rel="noopener noreferrer"><span class="problem-link__id">ABC431 C</span><span class="problem-link__title">Robot Factory</span><span class="sr-only">（AtCoder、新しいタブで開く）</span><svg class="icon problem-link__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></a></li>
+<li><a class="problem-link" href="https://atcoder.jp/contests/abc322/tasks/abc322_d" target="_blank" rel="noopener noreferrer"><span class="problem-link__id">ABC322 D</span><span class="problem-link__title">Polyomino</span><span class="sr-only">（AtCoder、新しいタブで開く）</span><svg class="icon problem-link__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></a></li>
+              </ul>
+            </article>
+
+            <article class="topic-card topic-card--message">
+              <header class="topic-card__head">
+                <span class="topic-index" aria-hidden="true">04</span>
+                <h3>ひとこと</h3>
+              </header>
+              <blockquote class="message-quote">
+                <span class="message-quote__mark" aria-hidden="true">“</span>
+                <p>パソコン関係の事が大好きな高校二年生です！</p>
+              </blockquote>
+              <p class="message-sign" aria-hidden="true">Rino-program</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="links" class="section" aria-labelledby="links-title">
+          <header class="section__head">
+            <div class="section__title-group">
+              <p class="eyebrow">Connect</p>
+              <h2 id="links-title">リンク</h2>
+            </div>
+            <p class="section__sub">外部サイトは新しいタブで開きます</p>
+          </header>
+          <div class="link-grid">
+<a class="link-card link-card--x" href="https://x.com/Rinoprogram" target="_blank" rel="noopener noreferrer"><span class="link-card__top"><span class="link-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-x"></use></svg></span><svg class="icon link-card__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span><span class="link-card__body"><span class="link-card__label">X</span><span class="link-card__handle">@Rinoprogram</span><span class="sr-only">（新しいタブで開く）</span></span></a>
+<a class="link-card link-card--github" href="https://github.com/Rino-program" target="_blank" rel="noopener noreferrer"><span class="link-card__top"><span class="link-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg></span><svg class="icon link-card__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span><span class="link-card__body"><span class="link-card__label">GitHub</span><span class="link-card__handle">@Rino-program</span><span class="sr-only">（新しいタブで開く）</span></span></a>
+<a class="link-card link-card--atcoder" href="https://atcoder.jp/users/yakiringo" target="_blank" rel="noopener noreferrer"><span class="link-card__top"><span class="link-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-atcoder"></use></svg></span><svg class="icon link-card__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span><span class="link-card__body"><span class="link-card__label">AtCoder</span><span class="link-card__handle">@yakiringo</span><span class="sr-only">（新しいタブで開く）</span></span></a>
+<a class="link-card link-card--website" href="https://rino-program.github.io/WEBHub" target="_blank" rel="noopener noreferrer"><span class="link-card__top"><span class="link-card__icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-globe"></use></svg></span><svg class="icon link-card__arrow" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span><span class="link-card__body"><span class="link-card__label">公式サイト</span><span class="link-card__handle">WEBHub</span><span class="sr-only">（新しいタブで開く）</span></span></a>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer__brand">
+            <span class="brand-mark" aria-hidden="true">R<span>/</span></span>
+            <div>
+              <p class="footer__name">Rino-program</p>
+              <p class="footer__caption">Digital Name Card</p>
+            </div>
+          </div>
+          <a class="footer__link" href="https://rino-program.github.io/WEBHub" target="_blank" rel="noopener noreferrer">
+            <span>公式サイト WEBHub</span>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+            <span class="sr-only">（新しいタブで開く）</span>
+          </a>
+          <p class="footer__copy">© Rino-program</p>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="dock" role="region" aria-label="ページのアクション">
+    <button class="btn btn--primary dock__qr" type="button" data-qr-open aria-haspopup="dialog" aria-controls="qr-dialog">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-qr"></use></svg>
+      <span>QRを表示</span>
+    </button>
+    <button class="dock__share" type="button" data-share aria-label="このページを共有">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-share"></use></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog class="qr-dialog" id="qr-dialog" aria-labelledby="qr-title" aria-describedby="qr-desc" data-canonical-url="https://rino-program.github.io/WEBHub/card/">
+    <div class="qr-sheet">
+      <div class="qr-sheet__grab" aria-hidden="true"></div>
+      <header class="qr-sheet__head">
+        <div>
+          <p class="eyebrow">Scan to open</p>
+          <h2 id="qr-title">このページのURL</h2>
+        </div>
+        <button class="icon-btn" type="button" data-qr-close aria-label="QRコードを閉じる">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-close"></use></svg>
+        </button>
+      </header>
+      <p class="qr-sheet__lead" id="qr-desc">カメラを向けると、このデジタル名刺を開けます。</p>
+      <div class="qr-frame">
+        <div class="qr-code"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" class="qr-svg" data-url="https://rino-program.github.io/WEBHub/card/" data-qr-version="4" data-qr-error="M" role="img" aria-label="このページのURL（https://rino-program.github.io/WEBHub/card/）のQRコード" shape-rendering="crispEdges"><title>このページのURL（https://rino-program.github.io/WEBHub/card/）のQRコード</title><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#161a2b" d="M4 4.5h7m2 0h2m2 0h1m2 0h5m1 0h2m2 0h7m-33 1h1m5 0h1m2 0h1m2 0h6m4 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h4m5 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h6m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h4m1 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h10m2 0h2m2 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h4m2 0h2m5 0h1m2 0h1m-25 1h1m1 0h5m5 0h2m1 0h1m1 0h1m4 0h1m1 0h1m1 0h5m-31 1h2m1 0h1m3 0h2m2 0h2m3 0h1m1 0h2m1 0h4m1 0h2m1 0h2m-31 1h2m1 0h5m1 0h1m5 0h1m2 0h1m1 0h2m6 0h1m1 0h2m-31 1h2m2 0h1m2 0h5m1 0h1m1 0h1m3 0h4m1 0h2m1 0h4m-32 1h1m2 0h5m1 0h1m1 0h1m6 0h2m1 0h1m1 0h3m1 0h3m1 0h1m-32 1h1m6 0h4m2 0h5m2 0h3m1 0h1m1 0h1m3 0h3m-33 1h1m2 0h1m1 0h3m4 0h1m5 0h2m5 0h2m1 0h1m2 0h1m-29 1h1m1 0h1m4 0h1m2 0h2m1 0h1m2 0h3m1 0h1m1 0h2m1 0h3m-31 1h1m1 0h2m1 0h3m3 0h4m2 0h1m1 0h1m2 0h4m1 0h2m1 0h1m1 0h1m-32 1h1m1 0h2m3 0h3m2 0h2m2 0h1m1 0h2m2 0h1m1 0h3m1 0h2m-31 1h4m2 0h1m2 0h4m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m1 0h2m-28 1h1m5 0h2m2 0h1m2 0h2m4 0h1m1 0h1m1 0h6m-33 1h1m1 0h10m2 0h3m3 0h6m1 0h3m1 0h1m-32 1h2m1 0h1m4 0h4m1 0h3m2 0h1m4 0h5m4 0h1m-33 1h1m1 0h1m3 0h2m3 0h1m1 0h1m1 0h2m3 0h1m1 0h1m1 0h1m2 0h2m1 0h2m-32 1h1m6 0h2m3 0h1m2 0h1m2 0h1m2 0h2m3 0h2m1 0h4m-33 1h1m3 0h1m1 0h5m1 0h2m1 0h1m1 0h1m4 0h1m1 0h6m2 0h1m-25 1h2m1 0h1m1 0h2m1 0h1m1 0h4m2 0h1m3 0h1m1 0h2m-32 1h7m4 0h3m1 0h2m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h2m2 0h2m1 0h2m2 0h1m1 0h4m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h1m2 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m2 0h3m2 0h6m2 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h3m4 0h2m2 0h1m3 0h2m1 0h2m-31 1h1m5 0h1m3 0h1m2 0h1m2 0h1m1 0h5m5 0h3m-31 1h7m1 0h3m3 0h1m1 0h2m1 0h2m1 0h3m1 0h2m3 0h1"/></svg></div>
+      </div>
+      <p class="qr-url" data-qr-url>https://rino-program.github.io/WEBHub/card/</p>
+      <div class="qr-actions">
+        <button class="btn btn--primary" type="button" data-copy-url>
+          <svg class="icon icon--copy" aria-hidden="true" focusable="false"><use href="#icon-copy"></use></svg>
+          <svg class="icon icon--check" aria-hidden="true" focusable="false"><use href="#icon-check"></use></svg>
+          <span data-copy-label>URLをコピー</span>
+        </button>
+        <button class="btn btn--ghost" type="button" data-share>
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-share"></use></svg>
+          <span>共有</span>
+        </button>
+      </div>
+      <button class="qr-sheet__close" type="button" data-qr-close>閉じる</button>
+      <p class="qr-offline">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-offline"></use></svg>
+        <span>このQRコードはオフラインでも表示できます</span>
+      </p>
+    </div>
+  </dialog>
+</body>
+</html>

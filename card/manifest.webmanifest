@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Rino-program | Digital Name Card",
+  "short_name": "Rino-program",
+  "description": "Rino-program（@Rinoprogram）のデジタル名刺。競プロ・Android/Webアプリ開発、AtCoder（yakiringo）のレート推移、得意なグラフ問題、お気に入り問題、各リンクをまとめています。",
+  "lang": "ja",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e9",
+  "theme_color": "#151931",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
