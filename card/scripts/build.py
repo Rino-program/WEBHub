@@ -39,6 +39,7 @@ from card_common import (  # noqa: E402
     CardError,
     is_int,
     load_json,
+    normalize_newlines,
     tier_for_rating,
     validate_https_url,
     write_if_changed,
@@ -642,6 +643,9 @@ def build_atcoder_js(snapshot: dict[str, Any]) -> str:
     )
 
 
+TEXT_PRECACHE_SUFFIXES = {".css", ".html", ".js", ".json", ".svg", ".webmanifest"}
+
+
 def build_sw_js(sw_template: str, index_html: str, atcoder_js: str) -> str:
     digests: list[str] = []
     for rel in PRECACHE_FILES:
@@ -653,7 +657,12 @@ def build_sw_js(sw_template: str, index_html: str, atcoder_js: str) -> str:
             path = CARD_ROOT / rel
             if not path.is_file():
                 raise CardError(f"Precache file is missing: {path}")
-            data = path.read_bytes()
+            if path.suffix.lower() in TEXT_PRECACHE_SUFFIXES:
+                # Normalize CRLF/LF so the generated cache version is platform-independent.
+                text = normalize_newlines(path.read_text(encoding="utf-8"))
+                data = text.encode("utf-8")
+            else:
+                data = path.read_bytes()
         digests.append(f"{rel}:{hashlib.sha256(data).hexdigest()}")
     cache_version = hashlib.sha256("|".join(digests).encode("utf-8")).hexdigest()[:12]
     precache_urls = ["./"] + [f"./{rel}" for rel in PRECACHE_FILES]

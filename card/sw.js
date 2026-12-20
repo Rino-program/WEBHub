@@ -1,5 +1,5 @@
 /* Generated from content/sw.template.js by scripts/build.py. Do not edit sw.js directly. */
-const CACHE_VERSION = "b8cdf6d8d426";
+const CACHE_VERSION = "2c951122cf6c";
 const CACHE_PREFIX = "rino-card-";
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`;
 const PRECACHE_URLS = ["./", "./index.html", "./manifest.webmanifest", "./data/atcoder.js", "./assets/css/style.css", "./assets/js/app.js", "./assets/fonts/space-grotesk-latin.woff2", "./assets/fonts/jetbrains-mono-latin.woff2", "./assets/img/avatar.webp", "./assets/icons/favicon.svg", "./assets/icons/icon-192.png", "./assets/icons/icon-512.png", "./assets/icons/icon-maskable-512.png", "./assets/icons/apple-touch-icon.png"];
