@@ -2,31 +2,31 @@
   "userId": "yakiringo",
   "profileUrl": "https://atcoder.jp/users/yakiringo",
   "source": "https://atcoder.jp/users/yakiringo/history/json",
-  "fetchedAt": "2026-12-18T23:48:11+09:00",
+  "fetchedAt": "2026-12-27T06:02:03+09:00",
   "current": {
-    "rating": 1152,
-    "tier": "green",
-    "tierLabel": "Green",
-    "date": "2026-12-12",
-    "contest": "ABC488"
+    "rating": 1215,
+    "tier": "cyan",
+    "tierLabel": "Cyan",
+    "date": "2026-12-26",
+    "contest": "ABC490"
   },
   "highest": {
-    "rating": 1152,
-    "tier": "green",
-    "tierLabel": "Green",
-    "date": "2026-12-12",
-    "contest": "ABC488"
+    "rating": 1215,
+    "tier": "cyan",
+    "tierLabel": "Cyan",
+    "date": "2026-12-26",
+    "contest": "ABC490"
   },
-  "ratedMatches": 80,
+  "ratedMatches": 82,
   "latest": {
-    "contest": "ABC488",
-    "date": "2026-12-12",
-    "startTime": "2026-12-12T21:00:00+09:00",
-    "oldRating": 1136,
-    "rating": 1152,
-    "diff": 16,
-    "performance": 1284,
-    "place": 2109
+    "contest": "ABC490",
+    "date": "2026-12-26",
+    "startTime": "2026-12-26T21:00:00+09:00",
+    "oldRating": 1133,
+    "rating": 1215,
+    "diff": 82,
+    "performance": 1771,
+    "place": 596
   },
   "history": [
     {
@@ -828,6 +828,26 @@
       "diff": 16,
       "performance": 1284,
       "place": 2109
+    },
+    {
+      "contest": "ABC489",
+      "date": "2026-12-20",
+      "startTime": "2026-12-20T21:00:00+09:00",
+      "oldRating": 1152,
+      "rating": 1133,
+      "diff": -19,
+      "performance": 948,
+      "place": 2780
+    },
+    {
+      "contest": "ABC490",
+      "date": "2026-12-26",
+      "startTime": "2026-12-26T21:00:00+09:00",
+      "oldRating": 1133,
+      "rating": 1215,
+      "diff": 82,
+      "performance": 1771,
+      "place": 596
     }
   ]
 }
